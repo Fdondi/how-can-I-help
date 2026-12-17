@@ -1,0 +1,22 @@
+[
+  {"id": "schreinerei", "name": "Ruth Brunner", "business": "Carpentry workshop, 6 people", "place": "Langnau im Emmental", "language": "German (Swiss)",
+   "situation": "54, runs the family Schreinerei with her husband. Quotes for kitchens and built-in wardrobes take her two evenings a week: she measures on site, writes notes by hand, then types a quote in Word from old ones and looks up material prices in supplier PDFs. Half the quotes never become jobs. Uses Bexio for invoices. Not a computer person, a bit sceptical."},
+  {"id": "grotto", "name": "Marco Bernasconi", "business": "Family grotto with 8 guest rooms", "place": "Valle Maggia, Ticino", "language": "Italian",
+   "situation": "Runs a seasonal grotto restaurant and small B&B with his sister. Bookings arrive by phone, email, WhatsApp and Booking.com in Italian, German and English; double bookings happen twice a season. Every spring he hires 4 seasonal staff and plans shifts on paper. Wonders if 'an AI' could answer the emails."},
+  {"id": "physio", "name": "Claire Rochat", "business": "Physiotherapy practice, 3 therapists", "place": "Lausanne", "language": "French",
+   "situation": "Owner and physiotherapist. Patients forget appointments (about 3 no-shows a week), she writes treatment reports to referring doctors at night, and billing to insurers is done by an external service. Worried about patient data and the nDSG. Heard colleagues use AI for dictation."},
+  {"id": "treuhand", "name": "Thomas Keller", "business": "One-person fiduciary (Treuhand)", "place": "Winterthur", "language": "German (Swiss)",
+   "situation": "Does bookkeeping and tax returns for 60 small clients, uses Abacus. Clients send receipts as phone photos, crumpled paper or a shoebox in February. He spends days typing them in. Very sceptical: 'AI invents numbers, and I sign the accounts.' Tests the assistant with pointed questions."},
+  {"id": "cosmetics", "name": "Nadia Haddad", "business": "Online shop for Swiss natural cosmetics", "place": "Basel", "language": "English",
+   "situation": "Shopify shop, 120 products, ships across Switzerland. Spends hours on customer emails (where is my order, ingredients, allergies) and needs product texts in German, French and Italian. Has a part-time helper. Tech-curious, has tried ChatGPT."},
+  {"id": "gemuese", "name": "Beat Zürcher", "business": "Organic farm with vegetable box subscriptions", "place": "Seeland, canton Bern", "language": "German (Swiss)",
+   "situation": "220 subscribers get a weekly Gemüseabo. Subscribers pause for holidays, swap items, change address by email or SMS; he keeps an Excel sheet, packs on Thursday and plans the delivery route in his head. Once a week he forgets a pause and someone gets a box they didn't want."},
+  {"id": "weddings", "name": "Sophie Meier", "business": "Wedding and event planner, solo", "place": "Zürich", "language": "English",
+   "situation": "Plans about 25 weddings a year. Lives in WhatsApp groups with couples and suppliers, keeps timelines in Google Docs, and re-types the same supplier details into every plan. Wants 'one place for everything' and wonders whether to have an app built."},
+  {"id": "garage", "name": "Davide Moretti", "business": "Car repair garage, 4 mechanics", "place": "Lugano", "language": "Italian",
+   "situation": "Independent garage. Customers call to ask if the car is ready, he writes estimates by hand, orders parts from three supplier websites, and forgets to remind customers about the MFK (vehicle inspection) and tyre changes. Has a basic garage software he barely uses."},
+  {"id": "nettoyage", "name": "Elena Popescu", "business": "Cleaning company, 25 part-time staff", "place": "Geneva", "language": "French",
+   "situation": "Offices and private homes. Shift plans change daily because of sick staff, timesheets come back on paper, she prepares payroll data for the accountant every month and handles client complaints about missed spots. Wants fewer phone calls at 6 a.m."},
+  {"id": "heatpump", "name": "Jonas Frei", "business": "Idea stage: heat-pump consultancy", "place": "Aarau", "language": "German (Swiss)",
+   "situation": "Recently retired HVAC engineer with 30 years of experience. Wants to start a small business telling homeowners whether a heat pump suits their house and what it would cost, before they call an installer. Has spreadsheets with his own rules of thumb, knows the cantonal subsidies, has no idea how to turn this into a website or product, and wants to know what is realistic for a one-man business."}
+]
